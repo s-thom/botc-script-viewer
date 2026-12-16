@@ -20,6 +20,13 @@ const { t, meta } = Astro.props;
   <slot name="top" />
 
   <header class="header screen-only">
+    <div class="wind-down">
+      <LocalisedMessage
+        t={t}
+        key="viewer.footer.windDownBanner"
+        params={{ externalLink: "https://www.youtube.com/watch?v=JkvF0vLmvtE" }}
+      />
+    </div>
     <div class="paper-border">
       <div class="pattern">
         <div class="header-content">
@@ -56,6 +63,15 @@ const { t, meta } = Astro.props;
     filter: drop-shadow(0 0 8px rgba(0, 0, 0, 0.5));
   }
 
+  .wind-down {
+    padding: 0.5rem;
+    text-align: center;
+    background-color: black;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
   .paper-border {
     background: var(--color-header-paper);
     padding-bottom: 12px;
@@ -67,9 +83,11 @@ const { t, meta } = Astro.props;
     justify-content: space-between;
 
     @supports (background-blend-mode: multiply) {
-      background-blend-mode: multiply;
-      background: url("../assets/header-ferns.webp")
-        var(--color-header-background);
+      background-blend-mode: multiply, normal;
+      background:
+        url("../assets/header-ferns.webp"),
+        url("../assets/pride-progress.svg") center / 100% 100% no-repeat
+          var(--color-header-background);
     }
   }
 

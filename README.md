@@ -20,9 +20,9 @@ If you want the technical details of how the site works, well, you're in the rig
 
 ## Acknowledgements
 
-This site is not in any way affiliated with The Pandemonium Institute. All roles and characters are the property of Steven Medway and The Pandemonium Institute.
+This site is not in any way affiliated with The Pandemonium Institute. All roles and characters are the property of The Pandemonium Institute.
 
-Blood on the Clocktower is a trademark of Steven Medway and The Pandemonium Institute.
+Blood on the Clocktower is a trademark of The Pandemonium Institute.
 
 ## Development instructions
 

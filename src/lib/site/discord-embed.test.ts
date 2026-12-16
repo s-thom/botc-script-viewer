@@ -82,19 +82,21 @@ function build(script: NormalisedScript, opts = options): any {
 describe("getDiscordEmbedJson", () => {
   it("shows the image and lists every character by team with view and print buttons", () => {
     const { component } = build(
-      makeScript(smallScript.characters, { author: "Steven Medway" }),
+      makeScript(smallScript.characters, {
+        author: "The Pandemonium Institute",
+      }),
     );
 
     assert.equal(component.type, 17);
     assert.equal(component.accent_color, undefined);
     assert.deepEqual(component.components, [
-      { type: 10, content: "# Trouble Brewing\nby Steven Medway" },
+      { type: 10, content: "# Trouble Brewing\nby The Pandemonium Institute" },
       {
         type: 12,
         items: [
           {
             media: { url: options.imageUrl },
-            description: "Trouble Brewing by Steven Medway",
+            description: "Trouble Brewing by The Pandemonium Institute",
           },
         ],
       },

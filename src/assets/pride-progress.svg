@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+  <rect width="100%" height="16.667%" fill="#e40303"/>
+  <rect y="16.666%" width="100%" height="16.668%" fill="#ff8c00"/>
+  <rect y="33.333%" width="100%" height="16.668%" fill="#ffed00"/>
+  <rect y="50%" width="100%" height="16.667%" fill="#008026"/>
+  <rect y="66.666%" width="100%" height="16.668%" fill="#004dff"/>
+  <rect y="83.333%" width="100%" height="16.667%" fill="#750787"/>
+  <svg width="100%" height="100%" viewBox="0 0 60 60" preserveAspectRatio="xMinYMid meet">
+    <path d="M0 0H30L60 30L30 60H0Z" fill="#000"/>
+    <path d="M0 0H20L50 30L20 60H0Z" fill="#613915"/>
+    <path d="M0 0H10L40 30L10 60H0Z" fill="#74d7ee"/>
+    <path d="M0 0L30 30L0 60Z" fill="#ffafc8"/>
+    <path d="M0 10L20 30L0 50Z" fill="#fff"/>
+  </svg>
+  <rect width="100%" height="100%" fill="#000" fill-opacity="0.4"/>
+</svg>

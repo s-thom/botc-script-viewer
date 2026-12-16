@@ -13,12 +13,13 @@
   "footer": {
     "communityCreatedContent": "Community created content",
     "notAffiliated": "This website is not affiliated with The Pandemonium Institute.",
-    "descriptionsNotice": "Character icons and descriptions are the property of Steven Medway and The Pandemonium Institute.",
+    "descriptionsNotice": "Character icons and descriptions are the property of The Pandemonium Institute and are the work of multiple individuals.",
     "madeBy": "Website made by {externalLink}{author}{/externalLink}.",
     "translatedBy": "Translations by {authors}.",
     "translatedByMachine": "Parts of this website were translated using machine translation. {link}Help translate this website{/link}.",
     "translatedByCommunity": "Additional translations from the {externalLink}community spreadsheet{/externalLink}.",
-    "sourceCode": "{externalLink}Source code{/externalLink}."
+    "sourceCode": "{externalLink}Source code{/externalLink}.",
+    "windDownBanner": "In response to {externalLink}recent revelations{/externalLink} about the state of TPI and one person in particular, I foresee few updates coming to this site. It will continue to function as-is."
   },
   "script": {
     "title": "{title}",
@@ -226,7 +227,7 @@
       "overflow": "There is too much on this page to fit, even at the smallest text size. Part of it will be cut off."
     },
     "footer": {
-      "copyright": "© Steven Medway, bloodontheclocktower.com"
+      "copyright": "© The Pandemonium Institute, bloodontheclocktower.com"
     }
   },
   "theme": {

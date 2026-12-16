@@ -18,6 +18,13 @@ const { t, meta } = Astro.props;
   <slot slot="head" name="head" />
 
   <header class="header">
+    <div class="wind-down">
+      <LocalisedMessage
+        t={t}
+        key="viewer.footer.windDownBanner"
+        params={{ externalLink: "https://www.youtube.com/watch?v=JkvF0vLmvtE" }}
+      />
+    </div>
     <div class="paper-border">
       <div class="pattern">
         <div class="header-content container">
@@ -28,10 +35,9 @@ const { t, meta } = Astro.props;
           </a>
         </div>
       </div>
-    </div>
-
-    <div class="floating-actions-container">
-      <HeaderActions t={t} translate={meta.translate} />
+      <div class="floating-actions-container">
+        <HeaderActions t={t} translate={meta.translate} />
+      </div>
     </div>
   </header>
 
@@ -48,7 +54,17 @@ const { t, meta } = Astro.props;
     filter: drop-shadow(0 0 8px rgba(0, 0, 0, 0.5));
   }
 
+  .wind-down {
+    padding: 0.5rem;
+    text-align: center;
+    background-color: black;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+  }
+
   .paper-border {
+    position: relative;
     background: var(--color-header-paper);
     padding-bottom: 12px;
   }
@@ -57,9 +73,11 @@ const { t, meta } = Astro.props;
     background: url("../assets/headerbg.webp") var(--color-header-background);
 
     @supports (background-blend-mode: multiply) {
-      background-blend-mode: multiply;
-      background: url("../assets/header-ferns.webp")
-        var(--color-header-background);
+      background-blend-mode: multiply, normal;
+      background:
+        url("../assets/header-ferns.webp"),
+        url("../assets/pride-progress.svg") center / 100% 100% no-repeat
+          var(--color-header-background);
     }
   }
 
