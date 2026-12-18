@@ -55,3 +55,10 @@ JSON files can't be printed directly. This website, the [official script tool](h
 2. Open your browser's print dialog (through the menu or pressing `ctrl/cmd + P`).
 3. Select "Save as PDF", or similar, from the printer selection.
 4. Select "Print".
+
+### Printing a separate night sheet
+
+1. Select "Download JSON" in the viewer.
+2. In [BOTC Script Tool by Onion](https://botc.letshare.fun/), drag the downloaded file onto the JSON input and select "Generate Script".
+3. Turn on "Storyteller Night Order Sheet" and select "Export PDF".
+4. Choose "Save as PDF" in the print dialog. When printing copies for the players, leave out the night sheet.
